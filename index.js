@@ -8,7 +8,9 @@ app.use(express.urlencoded({ extended: false }));
 const sendTwiml = (res) => {
   const twiml = `<?xml version="1.0" encoding="UTF-8"?>
 <Response>
-  <Message>hi</Message>
+  <Message>
+    Hi 👋 Thanks for messaging us. How can I help you today?
+  </Message>
 </Response>`;
 
   res.type('text/xml');
