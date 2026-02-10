@@ -17,11 +17,15 @@ const sendTwiml = (res) => {
 
 // GET /test - Returns TwiML with a message
 app.get('/test', (req, res) => {
+  console.log('GET /test request received');
+  console.log('Query params:', req.query);
   sendTwiml(res);
 });
 
 // POST /test - Returns TwiML with a message
 app.post('/test', (req, res) => {
+  console.log('POST /test request received');
+  console.log('Body:', req.body);
   sendTwiml(res);
 });
 
