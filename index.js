@@ -30,6 +30,12 @@ app.post('/test', (req, res) => {
   console.log('Body:', req.body);
   sendTwiml(res);
 });
+// POST /status_callback - Receives and logs Twilio status callbacks
+app.post('/status_callback', (req, res) => {
+  console.log('Status callback received:');
+  console.log('Body:', req.body);
+  res.sendStatus(200);
+});
 
 app.listen(port, () => {
   console.log(`Server running at http://localhost:${port}`);
